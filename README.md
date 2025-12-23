@@ -1,1 +1,1 @@
-Here is the Microsoft Rewards Bot. GB and happy point mining!
+THe following Script above helps mine Microsoft Points for usage.
